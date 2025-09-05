@@ -1,0 +1,13 @@
+body{font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:20px;background:#f6f7f9}
+.container{max-width:960px;margin:0 auto}
+.card{background:#fff;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,.05);padding:20px;margin-bottom:16px}
+h1{margin-top:0}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px;border-bottom:1px solid #eee;text-align:left}
+.status{font-weight:600}
+.badge{padding:4px 8px;border-radius:999px;background:#eee;display:inline-block}
+.form-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+button{padding:10px 14px;border-radius:8px;border:1px solid #ddd;background:#fff;cursor:pointer}
+button.primary{background:#0ea5e9;color:#fff;border-color:#0ea5e9}
+input{padding:10px;border:1px solid #ddd;border-radius:8px;width:100%}
+select{padding:10px;border:1px solid #ddd;border-radius:8px;width:100%}

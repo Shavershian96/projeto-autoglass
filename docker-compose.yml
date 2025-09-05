@@ -1,0 +1,29 @@
+version: "3.9"
+services:
+  db:
+    image: postgres:16
+    container_name: autoglass_os_db
+    environment:
+      POSTGRES_DB: autoglass_os
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+  api:
+    image: autoglass-os-api
+    container_name: autoglass_os_api
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      ASPNETCORE_URLS: http://+:8080
+      DB_PROVIDER: postgres
+      POSTGRES_CONNECTION_STRING: Host=db;Port=5432;Database=autoglass_os;Username=postgres;Password=postgres
+      CORS_ORIGIN: http://localhost:4200
+    ports:
+      - "8080:8080"
