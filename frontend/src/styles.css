@@ -1,13 +1,103 @@
-body{font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:20px;background:#f6f7f9}
-.container{max-width:960px;margin:0 auto}
-.card{background:#fff;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,.05);padding:20px;margin-bottom:16px}
-h1{margin-top:0}
-table{width:100%;border-collapse:collapse}
-th,td{padding:10px;border-bottom:1px solid #eee;text-align:left}
-.status{font-weight:600}
-.badge{padding:4px 8px;border-radius:999px;background:#eee;display:inline-block}
-.form-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
-button{padding:10px 14px;border-radius:8px;border:1px solid #ddd;background:#fff;cursor:pointer}
-button.primary{background:#0ea5e9;color:#fff;border-color:#0ea5e9}
-input{padding:10px;border:1px solid #ddd;border-radius:8px;width:100%}
-select{padding:10px;border:1px solid #ddd;border-radius:8px;width:100%}
+/* ===== Paleta inspirada no site da Autoglass ===== */
+:root{
+  --ag-blue-700:#0b5ed7;   /* azul principal (links/botões) */
+  --ag-blue-800:#0a53be;   /* hover */
+  --ag-blue-50:#eef6ff;    /* realce leve */
+  --ag-green-600:#1e9e6e;  /* acento positivo (concluído) */
+  --ag-amber-600:#f59e0b;  /* em andamento */
+  --ag-rose-600:#e11d48;   /* aberto */
+  --ag-bg:#f6f7fb;         /* fundo neutro */
+  --ag-card:#ffffff;       /* card branco */
+  --ag-text:#1a1a1a;       /* texto principal */
+  --ag-muted:#6b7280;      /* texto secundário */
+  --ag-border:#e5e7eb;     /* bordas */
+}
+
+/* ===== Reset/estrutura ===== */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: "Segoe UI", Roboto, system-ui, -apple-system, Arial, sans-serif;
+  background:var(--ag-bg);
+  color:var(--ag-text);
+}
+
+/* ===== Layout ===== */
+.container{max-width:960px;margin:36px auto;padding:0 16px}
+.card{
+  background:var(--ag-card);
+  border:1px solid var(--ag-border);
+  border-radius:14px;
+  box-shadow:0 6px 18px rgba(2,17,37,.06);
+  padding:22px;
+  margin-bottom:24px;
+}
+
+/* ===== Títulos ===== */
+h1{margin:0 0 10px;font-size:28px;font-weight:700}
+h2{margin:0 0 12px;font-size:20px;font-weight:600}
+p{color:var(--ag-muted);margin:0 0 8px}
+
+/* ===== Inputs / Botões ===== */
+input,select,button{
+  border-radius:10px;
+  padding:10px 14px;
+  font-size:14px;
+  border:1px solid var(--ag-border);
+}
+input{flex:1;background:#fff}
+button{
+  border:none;
+  background:var(--ag-blue-700);
+  color:#fff;
+  font-weight:600;
+  cursor:pointer;
+  transition:background .15s ease, transform .05s ease;
+}
+button:hover{background:var(--ag-blue-800)}
+button:active{transform:translateY(1px)}
+button[disabled]{background:#d1d5db;color:#fff;cursor:not-allowed}
+
+/* ===== Tabela ===== */
+table{width:100%;border-collapse:collapse;margin-top:8px}
+thead{background:#f3f4f6}
+th,td{padding:12px 10px;text-align:left;border-bottom:1px solid var(--ag-border)}
+tbody tr:nth-child(even){background:#fafafa}
+tbody tr:hover{background:var(--ag-blue-50)}
+
+/* ===== Badges de status (cores da marca) ===== */
+.badge{padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700}
+.badge.aberto{background:rgba(225,29,72,.12);color:var(--ag-rose-600);border:1px solid rgba(225,29,72,.25)}
+.badge.andamento{background:rgba(245,158,11,.12);color:var(--ag-amber-600);border:1px solid rgba(245,158,11,.25)}
+.badge.concluido{background:rgba(30,158,110,.12);color:var(--ag-green-600);border:1px solid rgba(30,158,110,.25)}
+
+/* ===== Helpers ===== */
+.row{display:flex;gap:8px;align-items:center}
+.small{font-size:12px;color:var(--ag-muted)}
+code{background:#eef2ff;padding:2px 6px;border-radius:6px}
+/* ===== Topbar estilo Autoglass ===== */
+.topbar {
+  background: var(--ag-blue-700);
+  color: #fff;
+  padding: 12px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,.15);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.topbar .logo {
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+}
+
+.topbar-right {
+  font-size: 13px;
+  opacity: 0.9;
+}
+

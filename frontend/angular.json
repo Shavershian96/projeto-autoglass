@@ -13,20 +13,37 @@
             "outputPath": "dist/autoglass-os-frontend",
             "index": "src/index.html",
             "main": "src/main.ts",
-            "polyfills": [],
-            "assets": ["src/favicon.ico", "src/assets"],
-            "styles": ["src/styles.css"],
-            "scripts": []
+            "tsConfig": "tsconfig.app.json",
+            "assets": [
+              "src/favicon.ico",
+              "src/assets"
+            ],
+            "styles": [
+              "src/styles.css"
+            ],
+            "scripts": [],
+            "polyfills": [
+              "zone.js"
+            ]
+          },
+          "configurations": {
+            "production": {
+              "optimization": true,
+              "outputHashing": "all"
+            }
           }
         },
         "serve": {
           "builder": "@angular-devkit/build-angular:dev-server",
           "options": {
-            "browserTarget": "autoglass-os-frontend:build"
+            "buildTarget": "autoglass-os-frontend:build"
           }
         }
       }
     }
   },
-  "defaultProject": "autoglass-os-frontend"
+  "defaultProject": "autoglass-os-frontend",
+  "cli": {
+    "analytics": "3ae0c4b7-828d-4cbe-b2cc-01ab9e64d75b"
+  }
 }

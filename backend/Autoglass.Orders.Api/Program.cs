@@ -1,3 +1,4 @@
+using Autoglass.Orders.Api.Models;
 using Autoglass.Orders.Api.Data;
 using Microsoft.EntityFrameworkCore;
 
@@ -49,9 +50,9 @@ using (var scope = app.Services.CreateScope())
     if (!db.Ordens.Any())
     {
         db.Ordens.AddRange(new[] {
-            new Models.OrdemServico { Cliente = "João Silva", Veiculo = "Civic 2018", Servico = "Troca de para-brisa", Status = "Aberto" },
-            new Models.OrdemServico { Cliente = "Maria Souza", Veiculo = "Onix 2020", Servico = "Calibragem e alinhamento", Status = "Em andamento" },
-            new Models.OrdemServico { Cliente = "Carlos Mendes", Veiculo = "HB20 2019", Servico = "Troca de vidro lateral", Status = "Concluído" },
+            new OrdemServico { Cliente = "João Silva", Veiculo = "Civic 2018", Servico = "Troca de para-brisa", Status = "Aberto" },
+            new OrdemServico { Cliente = "Maria Souza", Veiculo = "Onix 2020", Servico = "Calibragem e alinhamento", Status = "Em andamento" },
+            new OrdemServico { Cliente = "Carlos Mendes", Veiculo = "HB20 2019", Servico = "Troca de vidro lateral", Status = "Concluído" },
         });
         db.SaveChanges();
     }
