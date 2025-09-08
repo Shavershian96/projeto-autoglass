@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="../buildMultiTargeting/Autoglass.Orders.Api.props" />
-</Project>
