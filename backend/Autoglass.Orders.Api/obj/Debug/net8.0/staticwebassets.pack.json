@@ -1,0 +1,49 @@
+{
+  "Files": [
+    {
+      "Id": "/home/daniel/Documentos/Projeto Autoglass/autoglass-os/backend/Autoglass.Orders.Api/wwwroot/3rdpartylicenses.txt",
+      "PackagePath": "staticwebassets/3rdpartylicenses.txt"
+    },
+    {
+      "Id": "/home/daniel/Documentos/Projeto Autoglass/autoglass-os/backend/Autoglass.Orders.Api/wwwroot/favicon.ico",
+      "PackagePath": "staticwebassets/favicon.ico"
+    },
+    {
+      "Id": "/home/daniel/Documentos/Projeto Autoglass/autoglass-os/backend/Autoglass.Orders.Api/wwwroot/index.html",
+      "PackagePath": "staticwebassets/index.html"
+    },
+    {
+      "Id": "/home/daniel/Documentos/Projeto Autoglass/autoglass-os/backend/Autoglass.Orders.Api/wwwroot/main.2bf5236a2139e13c.js",
+      "PackagePath": "staticwebassets/main.2bf5236a2139e13c.js"
+    },
+    {
+      "Id": "/home/daniel/Documentos/Projeto Autoglass/autoglass-os/backend/Autoglass.Orders.Api/wwwroot/polyfills.67c6ab357d336f11.js",
+      "PackagePath": "staticwebassets/polyfills.67c6ab357d336f11.js"
+    },
+    {
+      "Id": "/home/daniel/Documentos/Projeto Autoglass/autoglass-os/backend/Autoglass.Orders.Api/wwwroot/runtime.b2a74aa1dcb3ad42.js",
+      "PackagePath": "staticwebassets/runtime.b2a74aa1dcb3ad42.js"
+    },
+    {
+      "Id": "/home/daniel/Documentos/Projeto Autoglass/autoglass-os/backend/Autoglass.Orders.Api/wwwroot/styles.8893e03d9fa51935.css",
+      "PackagePath": "staticwebassets/styles.8893e03d9fa51935.css"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.Autoglass.Orders.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.Autoglass.Orders.Api.props",
+      "PackagePath": "build\\Autoglass.Orders.Api.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.Autoglass.Orders.Api.props",
+      "PackagePath": "buildMultiTargeting\\Autoglass.Orders.Api.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.Autoglass.Orders.Api.props",
+      "PackagePath": "buildTransitive\\Autoglass.Orders.Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

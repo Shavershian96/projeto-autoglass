@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Autoglass.Orders.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+777b7b604b3e08d1e0ed7d53d04e05519f366350")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4f12ac3e86a3aa146625a2b2129c964eda3b83dc")]
 [assembly: System.Reflection.AssemblyProductAttribute("Autoglass.Orders.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Autoglass.Orders.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

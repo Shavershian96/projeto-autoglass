@@ -39,6 +39,11 @@ var app = builder.Build();
 app.UseSwagger();
 app.UseSwaggerUI();
 app.UseCors("AllowLocal");
+
+// >>> servir Angular (wwwroot)
+app.UseDefaultFiles();   // procura index.html
+app.UseStaticFiles();    // habilita arquivos do wwwroot
+
 app.MapControllers();
 
 // Ensure DB created + seed
@@ -60,4 +65,8 @@ using (var scope = app.Services.CreateScope())
 
 app.MapGet("/health", () => Results.Ok(new { status = "ok" }));
 
+// >>> fallback SPA (Angular)
+app.MapFallbackToFile("index.html");
+
+// roda ouvindo todas interfaces na 8080
 app.Run("http://0.0.0.0:8080");

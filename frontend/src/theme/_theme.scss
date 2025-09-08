@@ -1,25 +1,21 @@
-@use '@angular/material' as mat;
-@use 'src/theme/palette' as palette;
+@use "@angular/material" as mat;
+@use "src/theme/_palette" as palette;
 
-// Define tipografia customizada (opcional)
-$typography: mat.define-typography-config((fontFamily: 'Inter, Roboto, "Helvetica Neue", Arial, sans-serif',
-            headlineMedium: (font-size: 28px, font-weight: 700),
-            bodyLarge: (font-size: 16px, line-height: 1.6),
-        ));
+/* Define temas claro/escuro SOMENTE com cores para evitar erro de CSS var */
+$light-theme: mat.define-light-theme((
+  color: palette.$autoglass-colors
+));
+$dark-theme: mat.define-dark-theme((
+  color: palette.$autoglass-colors
+));
 
-// Tema claro principal
-$light-theme: mat.define-light-theme((color: palette.$autoglass-palette,
-            typography: $typography));
-
-// Tema escuro (opcional)
-$dark-theme: mat.define-dark-theme((color: palette.$autoglass-palette,
-            typography: $typography));
-
-// Exporta os estilos dos componentes com base no tema
+/* Core + todos componentes com o tema claro */
 @include mat.core();
 @include mat.all-component-themes($light-theme);
 
-// Se quiser dark mode automático, use uma classe `.dark`
-.dark {
-    @include mat.all-component-colors($dark-theme);
-}
+/* Cores do tema escuro quando um ancestral tiver .dark */
+.dark { @include mat.all-component-colors($dark-theme); }
+
+/* Utilitários globais */
+.container { max-width: 80rem; margin-inline: auto; padding-inline: 1rem; }
+.card { border-radius: 1rem; background: #fff; padding: 1.25rem; box-shadow: 0 6px 16px rgba(0,0,0,.08); }

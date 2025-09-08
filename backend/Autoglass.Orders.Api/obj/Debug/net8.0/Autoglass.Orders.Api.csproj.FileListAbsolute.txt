@@ -36,3 +36,4 @@
 /home/daniel/Documentos/Projeto Autoglass/autoglass-os/backend/Autoglass.Orders.Api/obj/Debug/net8.0/Autoglass.Orders.Api.pdb
 /home/daniel/Documentos/Projeto Autoglass/autoglass-os/backend/Autoglass.Orders.Api/obj/Debug/net8.0/Autoglass.Orders.Api.genruntimeconfig.cache
 /home/daniel/Documentos/Projeto Autoglass/autoglass-os/backend/Autoglass.Orders.Api/obj/Debug/net8.0/ref/Autoglass.Orders.Api.dll
+/home/daniel/Documentos/Projeto Autoglass/autoglass-os/backend/Autoglass.Orders.Api/bin/Debug/net8.0/Autoglass.Orders.Api.staticwebassets.runtime.json

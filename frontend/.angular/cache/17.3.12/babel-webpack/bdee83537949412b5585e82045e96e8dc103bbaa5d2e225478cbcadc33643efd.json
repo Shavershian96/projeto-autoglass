@@ -1,0 +1,1 @@
+{"ast":null,"code":"/** Base de API para desenvolvimento via proxy (sem CORS) */\nexport const API_BASE = '/api';","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

@@ -1,63 +1,27 @@
-# Autoglass - Mini Gestão de Ordens de Serviço (OS)
+# Autoglass OS
 
-Projeto full-stack simples para demonstrar C#/.NET 8 + Angular + integração Delphi.
+Sistema de Ordens de Serviço com frontend Angular + Angular Material e backend Node/Express.
 
-## Visão Geral
-- **Backend**: .NET 8 Web API com EF Core. Conecta em **Postgres** via Docker Compose ou usa **InMemory** fallback.
-- **Frontend**: Angular (standalone) com formulário de cadastro e listagem de OS.
-- **Delphi**: Cliente console que consome `GET /api/os` e exemplo VCL (REST).
+## Estrutura
+- `frontend/` → Angular 17, Material, UI responsiva
+- `backend/` → API (porta 8080) para gestão de ordens de serviço
 
-## Rodando com Docker (API + Postgres)
-Requisitos: Docker + Docker Compose
-
+## Rodar o projeto
+### Backend
 ```bash
-cd backend/Autoglass.Orders.Api
-# buildar a imagem da API
-docker build -t autoglass-os-api .
-
-# subir banco + API
-cd ../../
-docker compose up -d
-```
-
-A API ficará em `http://localhost:8080/swagger`.
-
-## Rodando o Frontend (Angular)
-Requisitos: Node.js LTS + npm + @angular/cli
-
-```bash
-cd frontend
+cd backend
 npm install
-npm start   # alias para: ng serve --host 0.0.0.0 --port 4200
-```
+npm run start
 
-Abra `http://localhost:4200`. O frontend aponta por padrão para `http://localhost:8080` (ajuste em `src/app/os.service.ts` se necessário).
-
-## Rodando a API local sem Docker (InMemory para testes rápidos)
-```bash
-cd backend/Autoglass.Orders.Api
-dotnet restore
-dotnet run
-```
-Por padrão, porta `http://localhost:8080` (config em `Program.cs`).
-
-## Delphi (Console)
-Abra `delphi/DelphiConsoleClient.dpr` no Delphi, compile e execute. Ele chama `GET http://localhost:8080/api/os`.
-
-## Diferenciais inclusos
-- Swagger/OpenAPI em `http://localhost:8080/swagger`
-- CORS liberado para `http://localhost:4200`
-- Seed automático de dados de exemplo
-- Dockerfile pronto para API
-- Docker Compose com Postgres 16
 
 ---
 
-## Estrutura
-```
-autoglass-os/
-  backend/Autoglass.Orders.Api/        # .NET 8 Web API
-  frontend/                             # Angular app (standalone)
-  delphi/                               # Cliente Delphi
-  sql/                                  # (opcional) scripts SQL de referência
-```
+### 5. Commitar e enviar
+Troque a URL pelo **repo que você já criou no GitHub**:
+
+```bash
+git add .
+git commit -m "feat: versão completa Autoglass OS (frontend + backend + configs)"
+git remote add origin git@github.com:SEUUSER/autoglass-os.git
+git push -u origin main
+
