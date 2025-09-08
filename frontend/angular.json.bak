@@ -19,8 +19,7 @@
               "src/assets"
             ],
             "styles": [
-              "src/custom-theme.scss",
-              "src/styles.css"
+              "src/styles.scss"
             ],
             "scripts": [],
             "polyfills": [
@@ -52,7 +51,6 @@
       }
     }
   },
-  "defaultProject": "autoglass-os-frontend",
   "cli": {
     "analytics": "3ae0c4b7-828d-4cbe-b2cc-01ab9e64d75b",
     "schematicCollections": [
