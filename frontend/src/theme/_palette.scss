@@ -1,0 +1,19 @@
+@use 'sass:map';
+@use '@angular/material' as mat;
+
+$primary: mat.define-palette(mat.$indigo-palette, 600);
+$accent:  mat.define-palette(mat.$amber-palette, 500);
+$warn:    mat.define-palette(mat.$red-palette);
+
+$theme: mat.define-light-theme((
+  color: (
+    primary: $primary,
+    accent:  $accent,
+    warn:    $warn,
+  ),
+  typography: mat.define-typography-config((
+    fontFamily: 'Inter, Roboto, "Helvetica Neue", Arial, sans-serif',
+    headlineMedium: (font-size: 28px, font-weight: 700),
+    bodyLarge: (font-size: 16px, line-height: 1.6),
+  ))
+));

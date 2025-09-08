@@ -19,6 +19,7 @@
               "src/assets"
             ],
             "styles": [
+              "src/custom-theme.scss",
               "src/styles.css"
             ],
             "scripts": [],
@@ -38,12 +39,23 @@
           "options": {
             "buildTarget": "autoglass-os-frontend:build"
           }
+        },
+        "lint": {
+          "builder": "@angular-eslint/builder:lint",
+          "options": {
+            "lintFilePatterns": [
+              "src/**/*.ts",
+              "src/**/*.html"
+            ]
+          }
         }
       }
     }
   },
-  "defaultProject": "autoglass-os-frontend",
   "cli": {
-    "analytics": "3ae0c4b7-828d-4cbe-b2cc-01ab9e64d75b"
+    "analytics": "3ae0c4b7-828d-4cbe-b2cc-01ab9e64d75b",
+    "schematicCollections": [
+      "angular-eslint"
+    ]
   }
 }
