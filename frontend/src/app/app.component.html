@@ -1,0 +1,22 @@
+<mat-sidenav-container class="h-screen">
+    <mat-sidenav mode="side" opened class="w-64">
+        <div class="p-4 text-sm">
+            <div class="font-bold mb-3">Menu</div>
+            <a mat-list-item routerLink="/os" class="block py-2">Ordens de Serviço</a>
+            <a mat-list-item routerLink="/clientes" class="block py-2">Clientes</a>
+            <a mat-list-item routerLink="/estoque" class="block py-2">Estoque</a>
+        </div>
+    </mat-sidenav>
+
+    <mat-sidenav-content>
+        <mat-toolbar color="primary" class="!sticky top-0 z-50">
+            <span class="font-semibold">Autoglass OS</span>
+            <span class="flex-1"></span>
+            <button mat-button>Usuário</button>
+        </mat-toolbar>
+
+        <main class="container my-6">
+            <router-outlet></router-outlet>
+        </main>
+    </mat-sidenav-content>
+</mat-sidenav-container>
