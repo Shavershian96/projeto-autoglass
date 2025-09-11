@@ -61,3 +61,7 @@ autoglass-os/
   delphi/                               # Cliente Delphi
   sql/                                  # (opcional) scripts SQL de referência
 ```
+<img width="1903" height="991" alt="dashboard" src="https://github.com/user-attachments/assets/87c53ea3-9fae-47f1-a5f8-b48ae99a3e2c" />
+<img width="1918" height="996" alt="os-list" src="https://github.com/user-attachments/assets/10464ccd-c916-493a-9102-14f170d88f71" />
+<img width="1917" height="994" alt="relatorios" src="https://github.com/user-attachments/assets/2d6f8fb3-fe96-4a02-b399-8f19b76a4f6d" />
+
